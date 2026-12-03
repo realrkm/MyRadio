@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Generic RTL2832U / R820T / R828D / RTL-SDR Blog V3 & V4 dongles -->
+    <usb-device vendor-id="3034" product-id="10290" /> <!-- 0x0BDA:0x2832 -->
+    <usb-device vendor-id="3034" product-id="10296" /> <!-- 0x0BDA:0x2838 -->
+    <usb-device vendor-id="7504" product-id="24713" /> <!-- Nooelec / HackRF -->
+</resources>
